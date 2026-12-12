@@ -1,0 +1,207 @@
+/* ------------------------------------------------------------------ */
+/*  Argon - Combat HUD (Wrath & Glory)                                  */
+/* ------------------------------------------------------------------ */
+
+/* Columna de recursos en el retrato (Ira, Fe, Ruina, Gloria) */
+.extended-combat-hud .portrait-hud .ech-wng-resources {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 2;
+    align-items: flex-end;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    pointer-events: all;
+}
+
+.extended-combat-hud .ech-wng-resource {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-width: 3.4rem;
+    padding: 0.25rem 0.55rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 4px;
+    background: rgba(10, 10, 14, 0.62);
+    backdrop-filter: var(--ech-blur-amount);
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.extended-combat-hud .ech-wng-resource:hover {
+    border-color: rgba(255, 255, 255, 0.6);
+    transform: translateX(-2px);
+}
+
+/* Defensa / Resiliencia: sólo lectura, algo más destacadas */
+.extended-combat-hud .ech-wng-resource.ech-wng-stat {
+    background: rgba(20, 28, 40, 0.75);
+    border-color: rgba(126, 200, 255, 0.35);
+}
+
+.extended-combat-hud .ech-wng-defence i { color: #7ec8ff; }
+.extended-combat-hud .ech-wng-resilience i { color: #ffd56a; }
+.extended-combat-hud .ech-wng-resilience + .ech-wng-resource:not(.ech-wng-stat) {
+    margin-top: 0.4rem;
+}
+
+.extended-combat-hud .ech-wng-resource.ech-wng-readonly {
+    cursor: default;
+}
+
+.extended-combat-hud .ech-wng-resource.ech-wng-readonly:hover {
+    border-color: rgba(255, 255, 255, 0.18);
+    transform: none;
+}
+
+.extended-combat-hud .ech-wng-resource.ech-wng-stat:hover {
+    border-color: rgba(126, 200, 255, 0.35);
+}
+
+.extended-combat-hud .ech-wng-resource i {
+    width: 1.1rem;
+    text-align: center;
+}
+
+.extended-combat-hud .ech-wng-wrath i { color: #ff5a36; }
+.extended-combat-hud .ech-wng-faith i { color: #ffe08a; }
+.extended-combat-hud .ech-wng-personal-ruin i { color: #b46cff; }
+.extended-combat-hud .ech-wng-glory i { color: #f5c542; }
+.extended-combat-hud .ech-wng-ruin i { color: #9b5cff; }
+
+/* Acciones especiales activas (Defensa total, Ataque total, cobertura, derribado) */
+.extended-combat-hud .action-element.ech-wng-active {
+    box-shadow: inset 0 0 0 2px #f5c542, 0 0 12px rgba(245, 197, 66, 0.55);
+}
+
+.extended-combat-hud .action-element.ech-wng-active .action-element-title {
+    color: #f5c542;
+}
+
+/* Arma descargada */
+.extended-combat-hud .ech-wng-unloaded {
+    box-shadow: inset 0 0 0 2px rgba(255, 70, 50, 0.85);
+}
+
+/* Cajón */
+.extended-combat-hud .ech-wng-dim {
+    opacity: 0.6;
+    font-size: 0.85em;
+}
+
+/* Iconos SVG del sistema sobre fondo oscuro */
+.extended-combat-hud .action-element[style*="wrath-and-glory/assets/icons/effects"],
+.extended-combat-hud .action-element[style*="icons/svg/"] {
+    background-size: 60%;
+    background-repeat: no-repeat;
+    background-position: center 35%;
+}
+
+/* Tarjeta de chat de acciones anunciadas */
+.ech-wng-chat header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+}
+
+/* Icono coloreado con el rojo del sistema W&G mediante máscara */
+.ech-wng-chat .ech-wng-chat-icon {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    background-color: #892e29;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+}
+
+.ech-wng-chat header h3 {
+    margin: 0;
+    border: none;
+    color: #892e29;
+}
+
+.ech-wng-chat .ech-wng-chat-ref {
+    margin-top: 0.35rem;
+    font-size: 0.9em;
+}
+
+.ech-wng-chat .ech-wng-chat-ref > i {
+    color: #892e29;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Modo compacto de Argon (ech-style-fantasy)                          */
+/* ------------------------------------------------------------------ */
+
+.extended-combat-hud.ech-style-fantasy .portrait-hud .ech-wng-resources.ech-wng-resources-compact {
+    position: static;
+    flex: 1 0 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 3px;
+    top: auto;
+    right: auto;
+    order: 10;
+}
+
+.extended-combat-hud.ech-style-fantasy .ech-wng-resources-compact .ech-wng-resource {
+    min-width: 0;
+    height: 18px;
+    padding: 0 5px;
+    gap: 3px;
+    font: 700 13px/1 "Modesto Condensed", var(--font-h1), serif;
+    border-radius: 4px;
+    background: var(--fx-well, rgba(10, 10, 14, 0.62));
+    border: 1px solid var(--fx-trim-faint, rgba(255, 255, 255, 0.18));
+    box-shadow: inset 0 0 4px #000;
+    backdrop-filter: none;
+}
+
+.extended-combat-hud.ech-style-fantasy .ech-wng-resources-compact .ech-wng-resource i {
+    width: auto;
+    font-size: 10px;
+}
+
+.extended-combat-hud.ech-style-fantasy .ech-wng-resources-compact .ech-wng-resource:hover {
+    transform: none;
+    border-color: var(--fx-accent-hi, rgba(255, 255, 255, 0.6));
+}
+
+.extended-combat-hud.ech-style-fantasy .ech-wng-resources-compact .ech-wng-resource.ech-wng-readonly:hover,
+.extended-combat-hud.ech-style-fantasy .ech-wng-resources-compact .ech-wng-resource.ech-wng-stat:hover {
+    border-color: var(--fx-trim-faint, rgba(255, 255, 255, 0.18));
+}
+
+.extended-combat-hud.ech-style-fantasy .ech-wng-resources-compact .ech-wng-resilience + .ech-wng-resource:not(.ech-wng-stat) {
+    margin-top: 0;
+    margin-left: 4px;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Modo clásico: el núcleo de Argon fija "Font Awesome 6 Pro" en las   */
+/*  flechas de las pestañas del cajón; con Font Awesome 7 (Foundry v14) */
+/*  aparecen como cuadros vacíos. Usamos la fuente de iconos de Foundry */
+/*  y dejamos sitio para que no se monten sobre el texto.               */
+/* ------------------------------------------------------------------ */
+
+.extended-combat-hud:where(:not(.ech-style-fantasy)) .ability-menu ul.ability-toggle li:not(.ability-toggle-icon) {
+    padding-right: 2.25rem;
+}
+
+.extended-combat-hud:where(:not(.ech-style-fantasy)) .ability-menu ul.ability-toggle li:after {
+    font-family: var(--font-awesome), "Font Awesome 7 Pro", "Font Awesome 6 Pro", "Font Awesome 7 Free", "Font Awesome 6 Free" !important;
+    font-weight: 900;
+    right: 0.75rem;
+}
+

@@ -1,0 +1,35 @@
+name: Release
+
+# Al publicar una release con etiqueta vX.Y.Z, ajusta la versión y las URLs del
+# module.json y adjunta module.json y module.zip a la release.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Preparar module.json
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          VERSION="${TAG#v}"
+          jq --arg v "$VERSION" \
+             --arg m "https://github.com/$REPO/releases/latest/download/module.json" \
+             --arg d "https://github.com/$REPO/releases/download/$TAG/module.zip" \
+             '.version=$v | .manifest=$m | .download=$d' module.json > module.tmp && mv module.tmp module.json
+
+      - name: Empaquetar
+        run: zip -r module.zip module.json README.md scripts styles lang
+
+      - name: Subir a la release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "${{ github.event.release.tag_name }}" module.json module.zip --clobber

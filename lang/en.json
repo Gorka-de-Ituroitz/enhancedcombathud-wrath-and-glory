@@ -1,0 +1,169 @@
+{
+  "ECHWNG": {
+    "Settings": {
+      "trackActions": {
+        "Name": "Track actions per round",
+        "Hint": "Shows Combat Action, Simple Action and Movement pips during combat and spends them when weapons, powers or special actions are used. Right-click the pips to give an action back."
+      },
+      "switchEquip": {
+        "Name": "Equip on weapon set change",
+        "Hint": "Choosing a weapon set in the HUD equips its weapons and unequips the weapons in the other sets."
+      },
+      "showSpecialActions": {
+        "Name": "Show special actions",
+        "Hint": "All-Out Attack, Full Defence, Charge, Hold, Reload, Ready, Run, Sprint, Fall Back, Cover, Prone, Conviction and Resolve."
+      },
+      "showAllTalents": {
+        "Name": "Show all talents",
+        "Hint": "When disabled, only talents with an associated test appear in the talents panel."
+      },
+      "showResources": {
+        "Name": "Show resources on the portrait",
+        "Hint": "Column with Wrath, Faith, personal Ruin and the global Glory and Ruin counters. Defence and Resilience are always shown."
+      },
+      "macroPanel": {
+        "Name": "Macro panel",
+        "Hint": "Adds the hotbar macro panel to the HUD."
+      },
+      "rulesPack": {
+        "Name": "Rules compendium",
+        "Hint": "Journal compendium with the Wrath & Glory rules linked by special actions and tests in chat and tooltips (defaults to the Core Rulebook, wng-core). Leave empty to hide links."
+      }
+    },
+    "Portrait": {
+      "Wounds": "Wounds",
+      "Shock": "Shock",
+      "DefenceAbbr": "DEF",
+      "ResilienceAbbr": "RES",
+      "Tier": "Tier",
+      "Rank": "Rank",
+      "Mob": "Mob",
+      "JoinCombat": "Join combat",
+      "RollInitiative": "Roll initiative",
+      "CombatNotStarted": "Combat has not started yet",
+      "TakeTurn": "Act now",
+      "EndTurn": "End turn",
+      "Seize": "Seize the Initiative",
+      "SeizeConfirm": "Seize the Initiative? Spends 1 Glory (or Ruin if you are the GM).",
+      "StatusNext": "You act next",
+      "StatusDone": "You have already acted this round"
+    },
+    "Resources": {
+      "Wrath": "Wrath",
+      "Faith": "Faith",
+      "PersonalRuin": "Personal Ruin",
+      "Glory": "Glory",
+      "Ruin": "Ruin",
+      "Hint": "Click: spend 1 · Right-click: gain 1"
+    },
+    "Drawer": {
+      "Title": "Attributes / Skills / Tests",
+      "AttributesSkills": "Attributes & Skills",
+      "Attributes": "Attributes",
+      "Skills": "Skills",
+      "Rating": "Rating",
+      "Total": "Total",
+      "TestsStats": "Tests & Combat",
+      "Tests": "Tests",
+      "Pool": "Pool",
+      "CombatStats": "Combat",
+      "Value": "Value",
+      "Determination": "Determination",
+      "DeterminationHint": "Roll to convert Wounds into Shock when taking damage.",
+      "Resolve": "Resolve",
+      "ResolveHint": "Fear or Terror test.",
+      "Conviction": "Conviction",
+      "ConvictionHint": "Corruption or Mutation test.",
+      "Stealth": "Stealth",
+      "Influence": "Influence",
+      "Defence": "Defence",
+      "Resilience": "Resilience",
+      "PassiveAwareness": "Passive Awareness",
+      "Speed": "Speed",
+      "FlyAbbr": "fly",
+      "Size": "Size",
+      "Corruption": "Corruption"
+    },
+    "Panel": {
+      "Combat": "Combat Action",
+      "Simple": "Simple Action",
+      "Movement": "Movement",
+      "Free": "Free & Reflexive",
+      "Weapons": "Weapons",
+      "Melee": "Melee",
+      "Ranged": "Ranged",
+      "Powers": "Psychic Powers",
+      "OtherPowers": "Other powers",
+      "AbilitiesTalents": "Talents & Abilities",
+      "Abilities": "Abilities",
+      "Talents": "Talents",
+      "Mutations": "Mutations",
+      "Gear": "Gear",
+      "PipsHint": "Right-click: give an action back",
+      "EndTurn": "End turn",
+      "Turn": "Turn"
+    },
+    "Special": {
+      "AllOutAttack": "All-Out Attack",
+      "AllOutAttackHint": "+2 dice to your melee attacks and −2 to your Defence. Click again to remove the effect.",
+      "FullDefence": "Full Defence",
+      "FullDefenceHint": "Make an Initiative test: your Defence increases by 1 plus the Icons rolled. Click again to remove the effect.",
+      "Charge": "Charge",
+      "ChargeHint": "Announces in chat that you charge your target. Then attack with your melee weapon.",
+      "ChargeChat": "Charges the enemy!",
+      "Hold": "Hold",
+      "HoldHint": "Announces in chat that you hold your action.",
+      "HoldChat": "Holds their action, waiting for the right moment.",
+      "Reload": "Reload",
+      "ReloadHint": "Reloads an equipped weapon marked as unloaded. Only shown when one needs it.",
+      "ReloadChoose": "Which weapon do you want to reload?",
+      "Ready": "Ready",
+      "ReadyHint": "Announces in chat that you draw, swap weapons or ready an item.",
+      "ReadyChat": "Readies their gear.",
+      "Run": "Run",
+      "RunHint": "Announces in chat that you run.",
+      "RunChat": "Breaks into a run.",
+      "FallBack": "Fall Back",
+      "FallBackHint": "Announces in chat that you fall back from melee.",
+      "FallBackChat": "Falls back from melee.",
+      "HalfCover": "Half Cover",
+      "HalfCoverHint": "+1 Defence while active. Does not spend an action.",
+      "FullCover": "Full Cover",
+      "FullCoverHint": "+2 Defence while active. Does not spend an action.",
+      "Prone": "Prone",
+      "ProneHint": "Toggles the Prone condition. Does not spend an action.",
+      "Resolve": "Resolve",
+      "ResolveHint": "Resolve test against Fear or Terror (pool {pool}). Does not spend an action.",
+      "Conviction": "Conviction",
+      "ConvictionHint": "Conviction test: Corruption or Mutation (pool {pool}). Does not spend an action.",
+      "Sprint": "Sprint",
+      "SprintHint": "Announces in chat that you sprint.",
+      "SprintChat": "Sprints at full speed.",
+      "AllOutAttackChat": "Throws themselves into an all-out attack.",
+      "FullDefenceChat": "Takes a full defence.",
+      "SeeRules": "Rules"
+    },
+    "Tooltip": {
+      "Damage": "Damage",
+      "ED": "ED",
+      "AP": "AP",
+      "Range": "Range",
+      "Salvo": "Salvo",
+      "Ammo": "Ammo",
+      "Status": "Status",
+      "NeedsReload": "Unloaded",
+      "DN": "DN",
+      "Activation": "Activation",
+      "Duration": "Duration",
+      "MultiTarget": "Multiple targets",
+      "Test": "Test",
+      "RuinCost": "Ruin cost",
+      "Uses": "Uses",
+      "Quantity": "Quantity",
+      "Traits": "Traits"
+    },
+    "Notify": {
+      "NoCombat": "There is no active combat to join."
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "ECHWNG": {
+    "Settings": {
+      "trackActions": {
+        "Name": "Contar acciones por ronda",
+        "Hint": "Muestra marcadores de Acción de Combate, Acción Simple y Movimiento durante el combate y los gasta al usar armas, poderes o acciones especiales. Clic derecho sobre los marcadores para devolver una acción."
+      },
+      "switchEquip": {
+        "Name": "Equipar al cambiar de conjunto de armas",
+        "Hint": "Al elegir un conjunto de armas en el HUD, las armas de ese conjunto se marcan como equipadas y las de los otros conjuntos se desequipan."
+      },
+      "showSpecialActions": {
+        "Name": "Mostrar acciones especiales",
+        "Hint": "Ataque total, Defensa total, Carga, Esperar, Recargar, Preparar, Correr, Esprintar, Retirada, Cobertura, Derribado, Convicción y Resolución."
+      },
+      "showAllTalents": {
+        "Name": "Mostrar todos los talentos",
+        "Hint": "Si está desactivado, en el panel de talentos sólo aparecen los que tienen una prueba asociada."
+      },
+      "showResources": {
+        "Name": "Mostrar recursos en el retrato",
+        "Hint": "Columna con Ira, Fe, Ruina personal y los contadores globales de Gloria y Ruina. Defensa y Resiliencia se muestran siempre."
+      },
+      "macroPanel": {
+        "Name": "Panel de macros",
+        "Hint": "Añade el panel de macros de la barra rápida al HUD."
+      },
+      "rulesPack": {
+        "Name": "Compendio de reglas",
+        "Hint": "Compendio de diarios con las reglas de Wrath & Glory al que enlazan las acciones especiales y las pruebas en el chat y en los tooltips (por defecto el del Core Rulebook, wng-core). Déjalo vacío para no mostrar enlaces."
+      }
+    },
+    "Portrait": {
+      "Wounds": "Heridas",
+      "Shock": "Shock",
+      "DefenceAbbr": "DEF",
+      "ResilienceAbbr": "RES",
+      "Tier": "Nivel",
+      "Rank": "Rango",
+      "Mob": "Turba",
+      "JoinCombat": "Unirse al combate",
+      "RollInitiative": "Tirar iniciativa",
+      "CombatNotStarted": "El combate aún no ha empezado",
+      "TakeTurn": "Actuar ahora",
+      "EndTurn": "Terminar turno",
+      "Seize": "Arrebatar la iniciativa",
+      "SeizeConfirm": "¿Arrebatar la iniciativa? Gasta 1 punto de Gloria (o de Ruina si eres el DJ).",
+      "StatusNext": "Eres el siguiente en actuar",
+      "StatusDone": "Ya has actuado esta ronda"
+    },
+    "Resources": {
+      "Wrath": "Ira",
+      "Faith": "Fe",
+      "PersonalRuin": "Ruina personal",
+      "Glory": "Gloria",
+      "Ruin": "Ruina",
+      "Hint": "Clic: gastar 1 · Clic derecho: ganar 1"
+    },
+    "Drawer": {
+      "Title": "Atributos / Habilidades / Pruebas",
+      "AttributesSkills": "Atributos y habilidades",
+      "Attributes": "Atributos",
+      "Skills": "Habilidades",
+      "Rating": "Rango",
+      "Total": "Total",
+      "TestsStats": "Pruebas y combate",
+      "Tests": "Pruebas",
+      "Pool": "Reserva",
+      "CombatStats": "Combate",
+      "Value": "Valor",
+      "Determination": "Determinación",
+      "DeterminationHint": "Tirada para convertir Heridas en Shock al recibir daño.",
+      "Resolve": "Resolución",
+      "ResolveHint": "Prueba de Miedo o de Terror.",
+      "Conviction": "Convicción",
+      "ConvictionHint": "Prueba de Corrupción o de Mutación.",
+      "Stealth": "Sigilo",
+      "Influence": "Influencia",
+      "Defence": "Defensa",
+      "Resilience": "Resiliencia",
+      "PassiveAwareness": "Percepción pasiva",
+      "Speed": "Velocidad",
+      "FlyAbbr": "vuelo",
+      "Size": "Tamaño",
+      "Corruption": "Corrupción"
+    },
+    "Panel": {
+      "Combat": "Acción de combate",
+      "Simple": "Acción simple",
+      "Movement": "Movimiento",
+      "Free": "Libres y reflejas",
+      "Weapons": "Armas",
+      "Melee": "Cuerpo a cuerpo",
+      "Ranged": "A distancia",
+      "Powers": "Poderes psíquicos",
+      "OtherPowers": "Otros poderes",
+      "AbilitiesTalents": "Talentos y habilidades",
+      "Abilities": "Habilidades",
+      "Talents": "Talentos",
+      "Mutations": "Mutaciones",
+      "Gear": "Equipo",
+      "PipsHint": "Clic derecho: devolver una acción",
+      "EndTurn": "Terminar turno",
+      "Turn": "Turno"
+    },
+    "Special": {
+      "AllOutAttack": "Ataque total",
+      "AllOutAttackHint": "+2 dados a tus ataques cuerpo a cuerpo y −2 a tu Defensa. Pulsa de nuevo para retirar el efecto.",
+      "FullDefence": "Defensa total",
+      "FullDefenceHint": "Haces una prueba de Iniciativa: tu Defensa aumenta en 1 más los iconos obtenidos. Pulsa de nuevo para retirar el efecto.",
+      "Charge": "Carga",
+      "ChargeHint": "Anuncia en el chat que cargas contra tu objetivo. Después, ataca con tu arma cuerpo a cuerpo.",
+      "ChargeChat": "¡Carga contra el enemigo!",
+      "Hold": "Esperar",
+      "HoldHint": "Anuncia en el chat que retrasas tu acción.",
+      "HoldChat": "Retrasa su acción a la espera del momento oportuno.",
+      "Reload": "Recargar",
+      "ReloadHint": "Recarga un arma equipada marcada como descargada. Sólo aparece cuando alguna lo necesita.",
+      "ReloadChoose": "¿Qué arma quieres recargar?",
+      "Ready": "Preparar",
+      "ReadyHint": "Anuncia en el chat que desenfundas, cambias de arma o preparas un objeto.",
+      "ReadyChat": "Prepara su equipo.",
+      "Run": "Correr",
+      "RunHint": "Anuncia en el chat que corres.",
+      "RunChat": "Echa a correr.",
+      "FallBack": "Retirada",
+      "FallBackHint": "Anuncia en el chat que te retiras del cuerpo a cuerpo.",
+      "FallBackChat": "Se retira del combate cuerpo a cuerpo.",
+      "HalfCover": "Cobertura parcial",
+      "HalfCoverHint": "+1 a la Defensa mientras esté activa. No gasta acción.",
+      "FullCover": "Cobertura total",
+      "FullCoverHint": "+2 a la Defensa mientras esté activa. No gasta acción.",
+      "Prone": "Derribado",
+      "ProneHint": "Activa o retira el estado Derribado. No gasta acción.",
+      "Resolve": "Resolución",
+      "ResolveHint": "Prueba de Resolución contra Miedo o Terror (reserva {pool}). No gasta acción.",
+      "Conviction": "Convicción",
+      "ConvictionHint": "Prueba de Convicción: Corrupción o Mutación (reserva {pool}). No gasta acción.",
+      "Sprint": "Esprintar",
+      "SprintHint": "Anuncia en el chat que esprintas.",
+      "SprintChat": "Esprinta a toda velocidad.",
+      "AllOutAttackChat": "Se lanza a un ataque total.",
+      "FullDefenceChat": "Adopta una defensa total.",
+      "SeeRules": "Reglas"
+    },
+    "Tooltip": {
+      "Damage": "Daño",
+      "ED": "DE",
+      "AP": "PA",
+      "Range": "Alcance",
+      "Salvo": "Ráfaga",
+      "Ammo": "Munición",
+      "Status": "Estado",
+      "NeedsReload": "Descargada",
+      "DN": "ND",
+      "Activation": "Activación",
+      "Duration": "Duración",
+      "MultiTarget": "Varios objetivos",
+      "Test": "Prueba",
+      "RuinCost": "Coste de Ruina",
+      "Uses": "Usos",
+      "Quantity": "Cantidad",
+      "Traits": "Rasgos"
+    },
+    "Notify": {
+      "NoCombat": "No hay ningún combate activo en el que unirse."
+    }
+  }
+}
