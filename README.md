@@ -71,3 +71,7 @@ https://github.com/Gorka-de-Ituroitz/enhancedcombathud-wrath-and-glory/releases/
 1. Sube el número de `version` en `module.json` y haz commit.
 2. En GitHub, crea una *release* con la etiqueta `vX.Y.Z` (por ejemplo `v1.2.3`).
 3. La acción **Release** adjunta automáticamente `module.json` y `module.zip` a la release, y Foundry detectará la actualización.
+
+## Licencia
+
+[MIT](LICENSE). Requiere el módulo Argon - Combat HUD (CORE) de theripper93 y el sistema Wrath & Glory, que tienen sus propias licencias.
